@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIGHTFALL — Security System</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div id="game">
+    <a class="back-link" href="../index.html#projects">← Портфолио</a>
+
+    <canvas id="view"></canvas>
+    <div id="grain"></div>
+    <div id="vignette"></div>
+
+    <div id="hud">
+      <div class="brand">
+        NIGHTFALL <span>— SECURITY SYSTEM</span>
+      </div>
+
+      <div class="clock">
+        <b id="time">12 AM</b>
+        <small>NIGHT <span id="night">1</span></small>
+      </div>
+
+      <div class="power">
+        <div class="powerline">
+          <span>POWER</span>
+          <strong id="power">100%</strong>
+        </div>
+        <div class="meter">
+          <i id="meter"></i>
+        </div>
+        <div class="usage">
+          USAGE <span id="usage">▮</span>
+        </div>
+      </div>
+
+      <div id="notice">
+        SHIFT STARTED — KEEP YOUR EYES OPEN
+      </div>
+    </div>
+
+    <div id="crosshair"></div>
+
+    <div id="doorControls" class="side-controls">
+
+      <section class="control-group left-group">
+        <div class="control-label">LEFT HALL</div>
+
+        <button id="leftDoor" class="hardware">
+          DOOR <span>OPEN</span>
+        </button>
+
+        <button id="leftLight" class="hardware light-btn">
+          LIGHT <span>OFF</span>
+        </button>
+      </section>
+
+      <section class="control-group right-group">
+        <div class="control-label">RIGHT HALL</div>
+
+        <button id="rightDoor" class="hardware">
+          DOOR <span>OPEN</span>
+        </button>
+
+        <button id="rightLight" class="hardware light-btn">
+          LIGHT <span>OFF</span>
+        </button>
+      </section>
+
+    </div>
+
+    <button id="tabletButton" class="tablet-button">
+      ▰ &nbsp; RAISE MONITOR <kbd>SPACE</kbd>
+    </button>
+
+    <div id="tablet" class="hidden">
+
+      <div class="monitor-header">
+        <span>NOCTURNE MALL / CCTV NETWORK</span>
+
+        <b id="camTitle">
+          CAM 01 — ABANDONED TOY STORE
+        </b>
+
+        <button id="closeTablet">
+          LOWER MONITOR ✕
+        </button>
+      </div>
+
+      <div class="monitor-body">
+
+        <div class="feed-wrap">
+          <canvas id="feed"></canvas>
+
+          <div class="feed-overlay">
+            <span id="feedName">CAM 01</span>
+            <span>REC ●</span>
+            <span id="signal">SIGNAL: WEAK</span>
+          </div>
+
+          <div id="camStatic"></div>
+          <div id="camWarning"></div>
+        </div>
+
+        <div class="cam-map">
+
+          <div class="map-title">
+            FACILITY MAP
+            <small>SELECT FEED</small>
+          </div>
+
+          <div id="camButtons"></div>
+
+          <div class="map-foot">
+            NOCTURNE MALL<br>
+            SECURITY NETWORK v.04
+          </div>
+
+        </div>
+      </div>
+
+      <div class="monitor-footer">
+        <span>▲ SIGNAL DEGRADED</span>
+
+        <span>
+          IF YOU SEE SOMETHING, IT MAY ALREADY SEE YOU.
+        </span>
+
+        <span id="feedStatus">ONLINE</span>
+      </div>
+
+    </div>
+
+    <div id="overlay" class="overlay">
+
+      <div class="title-card">
+
+        <div class="eyebrow">
+          NOCTURNE MALL · AFTER HOURS
+        </div>
+
+        <h1>NIGHTFALL</h1>
+
+        <p>
+          Some toys never learned when playtime ends.
+        </p>
+
+        <div class="divider"></div>
+
+        <p class="instructions">
+          SURVIVE UNTIL 6 AM<br>
+          WATCH THE CAMERAS. MANAGE YOUR POWER.<br>
+          KEEP THE DOORS CLOSED WHEN YOU MUST.
+        </p>
+
+        <button id="start" disabled>
+          LOADING…
+        </button>
+
+        <small>
+          Mouse to look · Click controls · SPACE monitor · ESC lower monitor
+        </small>
+
+      </div>
+    </div>
+
+    <div id="endScreen" class="overlay hidden">
+
+      <div class="title-card">
+
+        <div class="eyebrow" id="endEyebrow">
+          SHIFT REPORT
+        </div>
+
+        <h1 id="endTitle">6 AM</h1>
+
+        <p id="endMessage">
+          You made it through the night.
+        </p>
+
+        <div class="divider"></div>
+
+        <button id="restart">
+          TRY AGAIN
+        </button>
+
+      </div>
+    </div>
+
+    <div id="jumpscare" class="hidden">
+
+      <div id="scareEyes">◉　◉</div>
+      <div id="scareMouth">╱╲╱╲╱╲</div>
+
+      <div class="scare-label">
+        CONNECTION LOST
+      </div>
+
+    </div>
+
+    <div id="mobileHint">
+      Drag to look · Use the side controls
+    </div>
+
+  </div>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
